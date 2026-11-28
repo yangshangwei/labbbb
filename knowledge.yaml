@@ -1,0 +1,7 @@
+schema_version: 1
+paths:
+  projects: projects
+  requirements: requirements
+  issues: issues
+  knowledge: knowledge
+  releases: releases
