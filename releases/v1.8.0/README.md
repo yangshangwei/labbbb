@@ -9,5 +9,5 @@ title: "v1.8.0"
 
 
 <!-- multica:references:start -->
-
+- [V1.8.0 增加登录二次验证](../../requirements/REQ-29.md)
 <!-- multica:references:end -->
