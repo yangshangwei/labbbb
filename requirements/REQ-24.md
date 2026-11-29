@@ -18,3 +18,7 @@ type: "requirement"
 ## Context
 - 根 `pom.xml` 使用 `org.springframework.boot:spring-boot-starter-parent` 作为父 POM，版本为 `2.6.3`。
 - 根 `pom.xml` 同时定义了属性 `<spring-boot.version>2.6.3</spring-boot.version>`。
+
+## Result
+- 项目使用的 Spring Boot 版本是 `2.6.3`。
+- 已核对 `pom.xml:15-19`：父 POM `org.springframework.boot:spring-boot-starter-parent` 的版本为 `2.6.3`；`pom.xml:29` 的属性 `spring-boot.version` 同为 `2.6.3`。
